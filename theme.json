@@ -1,0 +1,16 @@
+{
+    "id": "arc-ctrltab-panel",
+    "name": "Arc CtrlTab Panel",
+    "description": "Mod that changes look of CtrlTab panel to look more modern, more like Arc.",
+    "homepage": "https://github.com/ssmrcek20/Arc-CtrlTab-Panel",
+    "preferences": "https://raw.githubusercontent.com/ssmrcek20/Arc-CtrlTab-Panel/main/preferences.json",
+    "readme": "https://raw.githubusercontent.com/ssmrcek20/Arc-CtrlTab-Panel/main/README.md",
+    "image": "https://raw.githubusercontent.com/ssmrcek20/Arc-CtrlTab-Panel/main/image.png",
+    "author": "ssmrcek20",
+    "version": "1.0.0",
+    "tags": ["zen", "css", "ctrltab panel"],
+    "createdAt": "2026-05-17",
+    "updatedAt": "2026-05-17",
+    "ai": "yes",
+    "fork": ["zen"]
+}
