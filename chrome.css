@@ -5,6 +5,7 @@
 
   #ctrlTab-panel {
     --panel-background: transparent !important;
+    --panel-background-color: transparent !important;
     --panel-shadow: none !important;
     --panel-border-color: transparent !important;
     --panel-color: rgba(255, 255, 255, 0.90) !important;
